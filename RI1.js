@@ -180,7 +180,7 @@ for (let personagem of dados) {
 }
 
 
-console.log('*****PERSONAGEM COM MAIOR VELOCIDADE:*****')
+console.log('*****PERSONAGEM COM MAIOR FORÇA:*****')
 console.log(maiorForca.descricao())
 console.log('----------------------------')
 
